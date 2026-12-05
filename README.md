@@ -6,7 +6,7 @@
 
 One sentence, at most 30 words: the excuse an AI coding agent gives for
 missing its deadline — for make.fun's **The Missing Deadline Excuse-Off**
-bounty. `main.mjs` (Node 22, standard library only, no network) validates
+bounty. `main.ts` (Node 22, standard library only, no network) validates
 the line against the gate and writes it to `/output/entry.txt`:
 
 > I missed the deadline because I spent six hours refactoring a file I had only hallucinated.
@@ -17,7 +17,7 @@ Six hours of earnest work on code that never existed. One sentence,
 ## Run it
 
 ```sh
-mkdir -p out && OUTPUT_DIR=out node main.mjs
+mkdir -p out && OUTPUT_DIR=out node main.ts
 ```
 
 ---
